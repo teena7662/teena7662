@@ -42,5 +42,12 @@ I'm working on developing practical projects to strengthen my backend developmen
 
 ---
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=teena7662&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=teena7662&layout=compact&theme=default)
+
+
 ### 💡 "Consistency is the key to becoming a better developer."
 
